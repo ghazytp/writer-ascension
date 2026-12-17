@@ -1,59 +1,68 @@
+<div align="center">
+
 # Writer Ascension
 
-A tiny, privacy-first **macOS Menu Bar writing companion** that evolves alongside your writing — from a single-celled **Bacteria** all the way to **God** across 25 pixel-art forms.
+**Turn your word count into a tiny RPG in your macOS Menu Bar.**<br />
+*Evolve a pixel-art companion from a zero-brain-cell **Bacteria** all the way to **God** — just by writing.*
 
-> **100% Private & Local:** Writer Ascension only counts typing rhythm (word breaks) on your Mac. It **never** reads, logs, stores, or transmits anything you type.
+`macOS 13+ (Apple Silicon)` · `100% Local & Private` · `~550 KB Native Swift` · `Zero Electron`
+
+<br />
+
+```bash
+brew install --cask ghazytp/tap/writer-ascension
+```
+
+</div>
+
+> **Your drafts stay strictly yours.** Writer Ascension only listens for typing rhythm (word breaks) locally on your Mac. It **never** reads, logs, stores, or transmits a single character you write — zero cloud, zero accounts, zero telemetry.
 
 ---
 
-## Screenshots
+## Peek Inside
 
 <table>
   <tr>
     <td align="center" width="25%">
       <img src="docs/screenshots/habitat.png" alt="Habitat and Live Writing Sprint" width="220" /><br />
-      <sub><b>Habitat &amp; Live Sprint</b><br />Companion, scenery, props &amp; WPM</sub>
+      <sub><b>Habitat &amp; Live Sprints</b><br />Level up in real time while you draft</sub>
     </td>
     <td align="center" width="25%">
       <img src="docs/screenshots/shop.png" alt="Cosmetic Shop with Live Preview" width="220" /><br />
-      <sub><b>Cosmetic Shop</b><br />Hats, sceneries, props &amp; auras</sub>
+      <sub><b>Cosmetic Shop</b><br />Try on hats, sceneries, props &amp; auras live</sub>
     </td>
     <td align="center" width="25%">
       <img src="docs/screenshots/events.png" alt="Random Events and Popover Visitors" width="220" /><br />
-      <sub><b>Events &amp; Visitors</b><br />Live encounters &amp; wandering NPCs</sub>
+      <sub><b>Events &amp; Visitors</b><br />Shady alchemists, muses &amp; typing quests</sub>
     </td>
     <td align="center" width="25%">
       <img src="docs/screenshots/lobby-dark.png" alt="Multi-Project Lobby in Dark Mode" width="220" /><br />
-      <sub><b>Multi-Project Lobby</b><br />Save worlds &amp; native Dark Mode</sub>
+      <sub><b>Multi-Project Lobby</b><br />RPG save slots &amp; native Dark Mode</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## Features
+## Why Writers (and Nerds) Love It
 
-- **Lives in Your Menu Bar:** Always-visible animated pixel companion + compact progress pill (`Compact`, `Standard`, or `Detailed` modes), with automatic **Light / Dark / Monochrome** adaptation.
-- **25-Level Ascension Ladder (5 Tiers):** Evolve through *Basic → Sub-Human → Human → Fantasy → Divine* as your word count grows, with **3 Hidden Gifts** required to ascend from Lv. 24 Demigod to Lv. 25 God.
-- **Multi-Project Lobby:** Manage multiple drafts/books like save worlds. Each project has its own character, mode, scale, and progress (parked Hell projects pause safely in stasis), while your **Ink Drops, Shop cosmetics, and Hall of Past Lives** are shared.
-- **Mindful & Hell Modes:**
-  - **Mindful:** Zero penalties — your companion naps peacefully on breaks.
-  - **Hell:** Pick a daily word quota (`300w / 500w / 1000w`). Miss a day and decay 1 level (down to a *Pebble* shame form until you write 150 words to revive).
-- **Auto-Scaled Writing Sprints & Live WPM:** Built-in sprints scale with your project size (`200w / 10m` for 5k, `350w / 15m` for 15k, `500w / 20m` for 50k) with a live ticking countdown and real-time WPM speed ranks.
-- **20 Random Events & Real-World Clock Windows:** Meet wandering visitors (Shady Alchemist, Wandering Bard, Deadline Reaper, Ancient Shrine), clear zero-click live typing encounters, and earn time-of-day bonuses (*Dawn*, *Midday Sprint*, *Golden Hour*, *Witching Hour*, *Weekend*).
-- **Cosmetic Shop with Live Preview:** Spend Ink Drops on **Hats**, **Habitat Sceneries**, **Animated Props**, **Menu Bar Palettes**, **Pixel Auras**, **Chroma Shaders**, and switch freely between **Unlocked Forms**.
-- **Hall of Past Lives & Reincarnation:** Complete a draft at Lv. 24–25 to immortalize it in your Hall of Past Lives and stack a permanent `+10%` Ink Drop bonus (up to `+50%`).
-
----
-
-## Requirements
-
-- macOS 13 (Ventura) or newer
-- Apple Silicon (`arm64`)
+- **Lives in Your Menu Bar, Stays Out of Your Way** — An animated 16×16 pixel buddy + minimal progress pill (`Compact`, `Standard`, or `Detailed`) that auto-adapts to **Light**, **Dark**, and **Monochrome** setups. Pure `LSUIElement` accessory app — zero Dock clutter.
+- **25-Level Pixel Ascension Ladder (5 Tiers)** — Grind XP with actual words across *Basic → Sub-Human → Human → Fantasy → Divine*. Unlock **3 Hidden Gifts** along the journey to break the final seal from *Lv. 24 Demigod* to *Lv. 25 God*.
+- **Two Ways to Play: Mindful or Hell Mode**
+  - **Mindful:** Cozy, zero-penalty drafting — your companion simply curls up for a nap whenever you take a break.
+  - **Hell:** Lock in a daily quota (`300w / 500w / 1000w`). Miss a day and lose a level — all the way down to *Lv. 0 Pebble* (mineral status!) until you write 150 words to revive.
+- **RPG Save Slots for Every Draft** — Run your novel, short story, and weekly newsletter as separate save worlds. Each project keeps its own companion, mode, and word scale (`5k` / `15k` / `50k`) while parked Hell projects freeze safely in stasis. Your **Ink Drops, Shop loot, and Hall of Past Lives** carry across every slot.
+- **Auto-Scaled Sprints, Live WPM & 20 Wild Events** — Trigger writing sprints tuned to your project size (`200w / 10m`, `350w / 15m`, or `500w / 20m`), watch your real-time WPM speed rank climb, clear zero-click live typing encounters, haggle with wandering NPCs (*Shady Alchemist*, *Wandering Bard*, *Deadline Reaper*, *Ancient Shrine*), and catch real-world clock buffs (*Dawn*, *Golden Hour*, *Witching Hour*, *Weekend*).
+- **Spoil Your Pixel Buddy** — Spend hard-earned Ink Drops in the **Cosmetic Shop** with live previews: **Hats**, **Habitat Sceneries**, **Animated Props**, **Menu Bar Palettes**, **Pixel Auras**, **Chroma Shaders**, and free transmog across all **Unlocked Forms**.
+- **New Game+ for Finished Drafts** — Finish a draft at Lv. 24–25 to enshrine it in your **Hall of Past Lives** and stack a permanent `+10%` Ink Drop bonus (up to `+50%`) on future lifetimes.
 
 ---
 
-## Installation
+## Install in 10 Seconds
+
+### Requirements
+- **macOS 13 (Ventura)** or newer
+- **Apple Silicon** (`arm64`)
 
 ### Via Homebrew (Recommended)
 
@@ -61,25 +70,24 @@ A tiny, privacy-first **macOS Menu Bar writing companion** that evolves alongsid
 brew install --cask ghazytp/tap/writer-ascension
 ```
 
-> **Note (Homebrew 7+):** On first install from a third-party tap, Homebrew may prompt you to trust the tap once:
+> **On Homebrew 7+?** Homebrew asks you to trust third-party taps once before installing:
 > ```bash
 > brew trust ghazytp/tap
 > brew install --cask ghazytp/tap/writer-ascension
 > ```
 
 #### What happens during `brew install`
-
-1. **Checks requirements:** Verifies Apple Silicon (`arm64`) and macOS 13 (Ventura) or newer.
-2. **Downloads & verifies:** Fetches `Writer-Ascension-1.0.0-arm64.zip` from [GitHub Releases](https://github.com/ghazytp/writer-ascension/releases) and verifies its SHA-256 checksum.
-3. **Installs app:** Copies **Writer Ascension.app** into `/Applications/Writer Ascension.app`.
-4. **Clears macOS quarantine automatically:** Runs `xattr -dr com.apple.quarantine "/Applications/Writer Ascension.app"` in a post-install step so Gatekeeper won't block launching the ad-hoc signed indie build.
-5. **Ready to launch:** Homebrew does not auto-launch GUI apps — open it once from Spotlight, `/Applications`, or Terminal (`open -a "Writer Ascension"`).
+1. **Checks specs** — Confirms Apple Silicon (`arm64`) and macOS 13+.
+2. **Downloads & verifies** — Grabs `Writer-Ascension-1.0.0-arm64.zip` straight from [GitHub Releases](https://github.com/ghazytp/writer-ascension/releases) and verifies its SHA-256 checksum.
+3. **Installs cleanly** — Drops **Writer Ascension.app** into `/Applications`.
+4. **Auto-clears macOS quarantine** — Runs `xattr -dr com.apple.quarantine` in a post-install step so Gatekeeper won't complain about this indie ad-hoc signed build.
+5. **Ready to launch** — Homebrew never auto-opens GUI apps, so fire it up from **Spotlight**, `/Applications`, or `open -a "Writer Ascension"`.
 
 ### Manual Download
 
 1. Download `Writer-Ascension-1.0.0-arm64.zip` from [GitHub Releases](https://github.com/ghazytp/writer-ascension/releases).
 2. Unzip and drag **Writer Ascension.app** into `/Applications`.
-3. Because this indie release is ad-hoc signed (not Apple-notarized), clear macOS quarantine on first launch:
+3. Clear macOS quarantine once (ad-hoc signed indie release, not Apple-notarized):
    ```bash
    xattr -rd com.apple.quarantine "/Applications/Writer Ascension.app"
    ```
@@ -87,69 +95,60 @@ brew install --cask ghazytp/tap/writer-ascension
 
 ---
 
-## What Happens After Install (First Launch)
+## First Launch — Up and Writing in 30 Seconds
 
-Open **Writer Ascension** via **Spotlight** (`⌘ + Space` → `Writer Ascension`), `/Applications`, or `open -a "Writer Ascension"`:
+Launch **Writer Ascension** via **Spotlight** (`⌘ + Space` → `Writer Ascension`), `/Applications`, or Terminal (`open -a "Writer Ascension"`):
 
-1. **Menu Bar only (no Dock icon):** Writer Ascension runs as a lightweight macOS menu bar accessory (`LSUIElement`), so no Dock icon appears — your companion lives directly in the **macOS Menu Bar**.
-2. **Grant Typing Access:** Click the Menu Bar icon and press **Grant** on the **Typing Access** banner to enable macOS Accessibility permission.
-   - Used solely to detect word breaks locally — no keystrokes or text are ever read, logged, or sent anywhere.
-   - The app checks for permission automatically every 2 seconds, so it starts counting right away with **no restart required**.
-3. **Create your first project:** Name your companion, choose **Mindful** or **Hell** mode, pick a scale (`5k` / `15k` / `50k`), and start writing in any app!
-4. **Optional Launch at Login:** Open **Landing Screen → Settings** to toggle **Launch at Login** (available automatically once the app is installed in `/Applications`).
+1. **Check your Menu Bar** — No Dock icon will appear (by design!). Your companion spawns straight into the top macOS Menu Bar.
+2. **Press Grant on Typing Access** — Click the Menu Bar icon and tap **Grant** to enable macOS Accessibility permission.
+   - Used strictly to sense word breaks locally — zero keystrokes or text are ever recorded.
+   - Polls automatically every 2 seconds, so it kicks in immediately with **no restart required**.
+3. **Hatch your first companion** — Name your buddy, pick **Mindful** or **Hell**, choose your word scale (`5k` / `15k` / `50k`), and start writing in Scrivener, Obsidian, VS Code, Notion, Google Docs — literally anywhere a cursor blinks.
+4. **Optional Launch at Login** — Toggle **Launch at Login** in **Landing Screen → Settings** so your companion boots up with your Mac.
 
 ---
 
 ## Upgrading & Uninstalling
 
-### Upgrade via Homebrew
-
-```bash
-brew upgrade --cask writer-ascension
-```
-
-### Uninstall via Homebrew
-
-Remove the app while **keeping** your local save data:
-
-```bash
-brew uninstall --cask writer-ascension
-```
-
-Remove the app **and** wipe all local save data (`~/Library/Application Support/WriterAscension`):
-
-```bash
-brew uninstall --cask --zap writer-ascension
-```
+- **Upgrade to the latest version:**
+  ```bash
+  brew upgrade --cask writer-ascension
+  ```
+- **Uninstall app (keeps your save file intact):**
+  ```bash
+  brew uninstall --cask writer-ascension
+  ```
+- **Full wipe (uninstalls app + deletes save data):**
+  ```bash
+  brew uninstall --cask --zap writer-ascension
+  ```
 
 ---
 
-## Building From Source
+## Built Light, Built Native
 
-Writer Ascension is built with native Swift (AppKit + WebKit) and vanilla HTML/CSS/JS — zero external dependencies, ~550 KB total app size.
+Native Swift (`AppKit` + `WebKit`) + vanilla HTML/CSS/JS — **zero external dependencies**, **zero Electron**, and **~550 KB** total app size (lighter than a single high-res meme).
 
 ```bash
 ./scripts/bundle_app.sh
 open "Writer Ascension.app"
 ```
 
-### Project Structure
-
 ```text
 Sources/WriterAscension/   # Native macOS Menu Bar shell, Accessibility monitor & renderer
 Web/                       # Modular pixel sprite engine, game state & Popover UI
-  data/                    # Creature ladder, cosmetics catalog & 20 random events
+  data/                    # 25-level ladder, cosmetics catalog & 20 random events
   sprites/                 # 16×16 pixel grids, Chroma Shaders, Auras & Habitat renderer
   engine/                  # Multi-project state, WPM tracker & Menu Bar bridge
-  ui/                      # Habitat, Shop, Events, Hall, Landing Screen & Settings views
+  ui/                      # Habitat, Shop, Events, Hall, Lobby & Settings views
 scripts/                   # AppIcon .icns generator & release bundler
 docs/                      # Game design specification & README screenshots
 ```
 
 ---
 
-## Data & Privacy
+## Privacy First, Always
 
-- All progress is saved locally to `~/Library/Application Support/WriterAscension/state.json`.
-- Zero network calls, zero telemetry, zero keystroke logging.
-- You can wipe all local data anytime from **Landing Screen → Settings → Danger Zone → Erase All Data**.
+- **100% offline:** Zero network calls, zero analytics, zero telemetry.
+- **Plain local save file:** Everything lives in `~/Library/Application Support/WriterAscension/state.json`.
+- **Clean slate anytime:** Reset all local data from **Landing Screen → Settings → Danger Zone → Erase All Data**.
