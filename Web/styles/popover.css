@@ -1,0 +1,856 @@
+/* Native macOS NSPopover Overrides — Compact Utility Proportions (320px) + Unified Monospace Font */
+:root {
+  --font-ui: 'SF Mono', ui-monospace, Menlo, Monaco, monospace !important;
+  --font-pixel: 'SF Mono', ui-monospace, Menlo, Monaco, monospace !important;
+  --font-mono: 'SF Mono', ui-monospace, Menlo, Monaco, monospace !important;
+}
+
+html, body {
+  width: 320px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  font-family: var(--font-mono) !important;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.macos-stage {
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.popover-shell {
+  width: 320px !important;
+  max-width: 320px !important;
+  height: 100vh !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.popover-shell::before {
+  display: none !important;
+}
+
+/* Sleek icon-only tab bar */
+.popover-tabs {
+  padding: 4px 6px 0 !important;
+  gap: 3px !important;
+}
+
+.pop-tab {
+  position: relative;
+  height: 34px !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 7px 7px 0 0 !important;
+}
+
+.pop-tab .od-icon {
+  --od-icon-size: 19px !important;
+  width: 19px !important;
+  height: 19px !important;
+}
+
+.pop-tab-badge {
+  position: absolute !important;
+  top: 4px !important;
+  right: 12px !important;
+  min-width: 14px !important;
+  height: 14px !important;
+  padding: 0 3px !important;
+  border-radius: 999px !important;
+  background: var(--bar-strong) !important;
+  color: #FFFFFF !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  line-height: 14px !important;
+  text-align: center !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.pop-tab-badge.is-warn {
+  background: var(--hell-accent) !important;
+}
+
+.settings-perm-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 7px;
+  background: var(--gold-soft);
+  border: 1px solid #E5CE95;
+  color: var(--gold-ink);
+  font-size: 11px;
+}
+
+.settings-perm-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.settings-perm-copy strong {
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.settings-perm-copy span {
+  font-size: 9.5px;
+  line-height: 1.3;
+  opacity: 0.88;
+}
+
+.macos-stage[data-macos-theme="dark"] .settings-perm-bar {
+  background: #332B19;
+  border-color: #6B5728;
+  color: #F3D999;
+}
+
+.popover-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  max-height: none !important;
+  padding: 10px 12px !important;
+}
+
+/* Compact buttons, cards & controls like our original SwiftUI v1 */
+.btn {
+  padding: 5px 9px !important;
+  font-size: 11.5px !important;
+  border-radius: 6px !important;
+}
+
+.btn-sm {
+  padding: 4px 8px !important;
+  font-size: 11px !important;
+}
+
+.seg-control {
+  padding: 2px !important;
+  display: flex !important;
+  overflow: hidden;
+}
+
+.seg-btn {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  padding: 4px 4px !important;
+  font-size: 10.5px !important;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.habitat-canvas {
+  width: 100% !important;
+  height: 148px !important;
+  object-fit: cover;
+}
+
+.habitat-overlay-top {
+  top: 5px !important;
+  left: 6px !important;
+  gap: 4px !important;
+}
+
+.habitat-overlay-right {
+  top: 5px !important;
+  right: 6px !important;
+}
+
+.scene-tag {
+  font-size: 9px !important;
+  padding: 1.5px 5px !important;
+  border-radius: 4px !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.01em;
+}
+
+.habitat-quote-box {
+  padding: 11px 12px 9px !important;
+}
+
+.creature-headline {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  margin-bottom: 4px !important;
+}
+
+.creature-tier-label {
+  font-size: 10.5px !important;
+  line-height: 1.2 !important;
+}
+
+.creature-name-px {
+  font-size: 16px !important;
+  line-height: 1.15 !important;
+}
+
+.next-preview-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  overflow: hidden;
+}
+
+.macos-stage[data-macos-theme="dark"] .next-preview-thumb {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.creature-flavor {
+  font-size: 11.5px !important;
+  margin-top: 2px !important;
+}
+
+.progress-panel {
+  padding: 8px 10px !important;
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 10px !important;
+}
+
+.macos-stage[data-macos-theme="dark"] .progress-panel {
+  background: #1E222B !important;
+  border-color: #2E333E !important;
+}
+
+.compact-stat-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 2px;
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.compact-stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.compact-stat-chip .lbl {
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.mini-stat {
+  padding: 5px 6px !important;
+}
+
+.mini-stat-val {
+  font-size: 13px !important;
+}
+
+.mini-stat-lbl {
+  font-size: 10px !important;
+}
+
+.quick-actions-grid {
+  gap: 6px !important;
+}
+
+.shop-item-row {
+  padding: 6px 8px !important;
+  gap: 8px !important;
+}
+
+.shop-thumb {
+  width: 34px !important;
+  height: 34px !important;
+}
+
+.shop-preview-card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.macos-stage[data-macos-theme="dark"] .shop-preview-card {
+  background: #1E222B;
+  border-color: #2E333E;
+}
+
+.shop-preview-canvas {
+  width: 100%;
+  height: 112px;
+  object-fit: cover;
+  display: block;
+}
+
+.scene-tag-btn {
+  cursor: pointer;
+}
+
+.scene-tag-btn:hover {
+  filter: brightness(1.15);
+}
+
+.shop-item-row[data-preview-type] {
+  cursor: pointer;
+}
+
+.shop-item-row.is-previewing {
+  border-color: var(--bar-strong) !important;
+  box-shadow: 0 0 0 1px var(--bar-strong);
+}
+
+.tier-pill {
+  font-size: 9.5px !important;
+  padding: 2px 6px !important;
+  white-space: nowrap !important;
+  width: fit-content;
+}
+
+.visitor-card {
+  padding: 10px !important;
+}
+
+.visitor-card-head {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+}
+
+.visitor-portrait {
+  width: 52px !important;
+  height: 52px !important;
+  flex: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visitor-portrait canvas {
+  width: 48px !important;
+  height: 48px !important;
+}
+
+.simple-setting-row .seg-control {
+  width: 204px !important;
+}
+
+.seg-grid-3 {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 5px !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+.seg-grid-3 .seg-btn {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-radius: 6px !important;
+  padding: 5px 4px !important;
+  color: var(--ink-secondary) !important;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.seg-grid-3 .seg-btn:hover {
+  border-color: var(--ink-muted) !important;
+  color: var(--ink-primary) !important;
+}
+
+.seg-grid-3 .seg-btn[aria-pressed="true"] {
+  background: var(--bar-strong) !important;
+  border-color: var(--bar-strong) !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+}
+
+.macos-stage[data-macos-theme="dark"] .seg-grid-3 .seg-btn {
+  background: #222630 !important;
+  border-color: #353B48 !important;
+  color: #C2C9D6 !important;
+}
+
+.macos-stage[data-macos-theme="dark"] .seg-grid-3 .seg-btn:hover {
+  background: #2A2F3C !important;
+  border-color: #4D5668 !important;
+  color: #FFFFFF !important;
+}
+
+.macos-stage[data-macos-theme="dark"] .seg-grid-3 .seg-btn[aria-pressed="true"] {
+  background: var(--bar-strong-dark) !important;
+  border-color: var(--bar-accent-dark) !important;
+  color: #FFFFFF !important;
+}
+
+.native-perm-banner {
+  margin: 8px 10px 4px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--gold-soft);
+  border: 1px solid #E5CE95;
+  color: var(--gold-ink);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 11.5px;
+}
+
+.native-perm-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.native-perm-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.native-perm-close {
+  border: 0;
+  background: transparent;
+  color: currentColor;
+  opacity: 0.65;
+  font-size: 14px;
+  line-height: 1;
+  padding: 0 2px;
+  cursor: pointer;
+}
+
+.native-perm-close:hover {
+  opacity: 1;
+}
+
+.macos-stage[data-macos-theme="dark"] .native-perm-banner {
+  background: #332B19;
+  border-color: #6B5728;
+  color: #F3D999;
+}
+
+.native-footer {
+  padding: 4px 10px !important;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px !important;
+  line-height: 1.2;
+  color: var(--ink-muted);
+  flex: none;
+}
+
+.native-footer .btn {
+  padding: 2px 6px !important;
+  font-size: 10px !important;
+}
+
+.macos-stage[data-macos-theme="dark"] .native-footer {
+  background: #1B1E25;
+  border-top-color: #2E333E;
+  color: #939CAC;
+}
+
+/* Crisp Ink Drop Currency Icon */
+.ink-icon {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  vertical-align: -2px;
+  flex: none;
+  color: var(--bar-strong);
+}
+
+.btn-primary .ink-icon {
+  color: currentColor;
+}
+
+/* Compact, clean Settings rows (like v1 SwiftUI simplicity) */
+.simple-setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.simple-setting-row:last-child {
+  border-bottom: 0;
+}
+
+.simple-setting-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.simple-setting-row .seg-control {
+  width: 196px;
+  flex: none;
+}
+
+.simple-check-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+.simple-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.simple-check input[type="checkbox"] {
+  accent-color: var(--bar-strong);
+  width: 13px;
+  height: 13px;
+  margin: 0;
+}
+
+.simple-details {
+  padding-top: 8px;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.simple-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  user-select: none;
+}
+
+/* Start Screen */
+.start-hero-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.macos-stage[data-macos-theme="dark"] .start-hero-card {
+  background: #1E222B;
+  border-color: #2E333E;
+}
+
+.start-hero-sprite {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.macos-stage[data-macos-theme="dark"] .start-hero-sprite {
+  background: #252A36;
+  border-color: #343A47;
+}
+
+.start-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.start-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.start-input {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-size: 11.5px;
+  line-height: 1.3;
+}
+
+.macos-stage[data-macos-theme="dark"] .start-input {
+  background: #1A1E26;
+  border-color: #353B48;
+  color: #F1F3F7;
+}
+
+.start-input:focus {
+  outline: none;
+  border-color: var(--bar-strong);
+}
+
+.start-hint {
+  font-size: 10px;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+/* Danger Zone styling */
+.danger-zone-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--hell-soft);
+  border: 1px solid #E5ABA4;
+}
+
+.macos-stage[data-macos-theme="dark"] .danger-zone-row {
+  background: rgba(184, 66, 53, 0.14);
+  border-color: rgba(224, 107, 93, 0.38);
+}
+
+.danger-zone-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--hell-accent);
+}
+
+.macos-stage[data-macos-theme="dark"] .danger-zone-label {
+  color: #F08074;
+}
+
+.danger-zone-hint {
+  font-size: 9.5px;
+  color: var(--hell-ink);
+  opacity: 0.85;
+}
+
+.macos-stage[data-macos-theme="dark"] .danger-zone-hint {
+  color: #E8ADA6;
+}
+
+.btn-danger-outline {
+  background: transparent !important;
+  border-color: var(--hell-accent) !important;
+  color: var(--hell-accent) !important;
+}
+
+.btn-danger-outline:hover {
+  background: var(--hell-accent) !important;
+  color: #FFFFFF !important;
+}
+
+.macos-stage[data-macos-theme="dark"] .btn-danger-outline {
+  border-color: #E06B5D !important;
+  color: #F08074 !important;
+}
+
+.macos-stage[data-macos-theme="dark"] .btn-danger-outline:hover {
+  background: #B84235 !important;
+  border-color: #E06B5D !important;
+  color: #FFFFFF !important;
+}
+
+.is-danger-pill {
+  background: rgba(184, 66, 53, 0.16) !important;
+  color: #E06B5D !important;
+}
+
+/* Minecraft-style Lobby & Footer Switcher */
+.footer-project-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-secondary);
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  max-width: 220px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: left;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.footer-project-btn:hover:not(:disabled) {
+  background: var(--bg-muted);
+  color: var(--ink-primary);
+}
+
+.macos-stage[data-macos-theme="dark"] .footer-project-btn {
+  color: #AEB7C7;
+}
+
+.macos-stage[data-macos-theme="dark"] .footer-project-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+}
+
+.footer-project-btn:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.lobby-nav-tabs {
+  width: 100%;
+}
+
+.lobby-brand-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 2px 4px;
+}
+
+.lobby-brand-left {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.lobby-brand-badge {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.macos-stage[data-macos-theme="dark"] .lobby-brand-badge {
+  background: #1E222B;
+  border-color: #2E333E;
+}
+
+.lobby-brand-title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink-primary);
+  white-space: nowrap;
+}
+
+.lobby-warn-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--hell-accent);
+  margin-left: 4px;
+  vertical-align: 1px;
+}
+
+.project-world-card {
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 8px !important;
+  padding: 8px !important;
+}
+
+.project-world-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.project-world-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.project-world-card .shop-thumb {
+  width: 38px !important;
+  height: 38px !important;
+  flex: none;
+}
+
+/* True Floating Toast Overlay (zero layout shift!) */
+.floating-toast {
+  position: fixed;
+  left: 10px;
+  right: 10px;
+  bottom: 34px;
+  z-index: 120;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: rgba(25, 39, 31, 0.94);
+  border: 1px solid var(--bar-accent);
+  color: #DDF5E5;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+  animation: toast-pop 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.macos-stage[data-macos-theme="light"] .floating-toast {
+  background: rgba(24, 34, 28, 0.92);
+  border-color: var(--bar-strong);
+  color: #F2FBF5;
+}
+
+@keyframes toast-pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

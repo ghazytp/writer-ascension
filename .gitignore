@@ -1,0 +1,9 @@
+# Built macOS app & release archives (distributed via GitHub Releases)
+Writer Ascension.app/
+*.zip
+*.dmg
+
+# Build & macOS artifacts
+.build/
+.swiftpm/
+.DS_Store
