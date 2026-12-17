@@ -6,6 +6,31 @@ A tiny, privacy-first **macOS Menu Bar writing companion** that evolves alongsid
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/habitat.png" alt="Habitat and Live Writing Sprint" width="220" /><br />
+      <sub><b>Habitat &amp; Live Sprint</b><br />Companion, scenery, props &amp; WPM</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/shop.png" alt="Cosmetic Shop with Live Preview" width="220" /><br />
+      <sub><b>Cosmetic Shop</b><br />Hats, sceneries, props &amp; auras</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/events.png" alt="Random Events and Popover Visitors" width="220" /><br />
+      <sub><b>Events &amp; Visitors</b><br />Live encounters &amp; wandering NPCs</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="docs/screenshots/lobby-dark.png" alt="Multi-Project Lobby in Dark Mode" width="220" /><br />
+      <sub><b>Multi-Project Lobby</b><br />Save worlds &amp; native Dark Mode</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Features
 
 - **Lives in Your Menu Bar:** Always-visible animated pixel companion + compact progress pill (`Compact`, `Standard`, or `Detailed` modes), with automatic **Light / Dark / Monochrome** adaptation.
@@ -36,11 +61,19 @@ A tiny, privacy-first **macOS Menu Bar writing companion** that evolves alongsid
 brew install --cask ghazytp/tap/writer-ascension
 ```
 
-To upgrade later:
+> **Note (Homebrew 7+):** On first install from a third-party tap, Homebrew may prompt you to trust the tap once:
+> ```bash
+> brew trust ghazytp/tap
+> brew install --cask ghazytp/tap/writer-ascension
+> ```
 
-```bash
-brew upgrade --cask writer-ascension
-```
+#### What happens during `brew install`
+
+1. **Checks requirements:** Verifies Apple Silicon (`arm64`) and macOS 13 (Ventura) or newer.
+2. **Downloads & verifies:** Fetches `Writer-Ascension-1.0.0-arm64.zip` from [GitHub Releases](https://github.com/ghazytp/writer-ascension/releases) and verifies its SHA-256 checksum.
+3. **Installs app:** Copies **Writer Ascension.app** into `/Applications/Writer Ascension.app`.
+4. **Clears macOS quarantine automatically:** Runs `xattr -dr com.apple.quarantine "/Applications/Writer Ascension.app"` in a post-install step so Gatekeeper won't block launching the ad-hoc signed indie build.
+5. **Ready to launch:** Homebrew does not auto-launch GUI apps — open it once from Spotlight, `/Applications`, or Terminal (`open -a "Writer Ascension"`).
 
 ### Manual Download
 
@@ -54,11 +87,40 @@ brew upgrade --cask writer-ascension
 
 ---
 
-## First Launch Setup
+## What Happens After Install (First Launch)
 
-1. Launch **Writer Ascension** — your companion appears in the macOS Menu Bar.
-2. Click the Menu Bar icon and press **Grant** on the **Typing Access** banner to allow macOS Accessibility permission (used solely to detect word breaks locally; no keystrokes or text are ever recorded).
-3. Create your first project (name your companion, pick **Mindful** or **Hell**, and choose your **5k / 15k / 50k** scale) and start writing in any app!
+Open **Writer Ascension** via **Spotlight** (`⌘ + Space` → `Writer Ascension`), `/Applications`, or `open -a "Writer Ascension"`:
+
+1. **Menu Bar only (no Dock icon):** Writer Ascension runs as a lightweight macOS menu bar accessory (`LSUIElement`), so no Dock icon appears — your companion lives directly in the **macOS Menu Bar**.
+2. **Grant Typing Access:** Click the Menu Bar icon and press **Grant** on the **Typing Access** banner to enable macOS Accessibility permission.
+   - Used solely to detect word breaks locally — no keystrokes or text are ever read, logged, or sent anywhere.
+   - The app checks for permission automatically every 2 seconds, so it starts counting right away with **no restart required**.
+3. **Create your first project:** Name your companion, choose **Mindful** or **Hell** mode, pick a scale (`5k` / `15k` / `50k`), and start writing in any app!
+4. **Optional Launch at Login:** Open **Landing Screen → Settings** to toggle **Launch at Login** (available automatically once the app is installed in `/Applications`).
+
+---
+
+## Upgrading & Uninstalling
+
+### Upgrade via Homebrew
+
+```bash
+brew upgrade --cask writer-ascension
+```
+
+### Uninstall via Homebrew
+
+Remove the app while **keeping** your local save data:
+
+```bash
+brew uninstall --cask writer-ascension
+```
+
+Remove the app **and** wipe all local save data (`~/Library/Application Support/WriterAscension`):
+
+```bash
+brew uninstall --cask --zap writer-ascension
+```
 
 ---
 
@@ -81,7 +143,7 @@ Web/                       # Modular pixel sprite engine, game state & Popover U
   engine/                  # Multi-project state, WPM tracker & Menu Bar bridge
   ui/                      # Habitat, Shop, Events, Hall, Landing Screen & Settings views
 scripts/                   # AppIcon .icns generator & release bundler
-docs/                      # Game design specification
+docs/                      # Game design specification & README screenshots
 ```
 
 ---
